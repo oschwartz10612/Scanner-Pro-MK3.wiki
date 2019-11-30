@@ -1,4 +1,3 @@
-## FCPS Firmware 2.0
 Firmware 2.0 comes currently has the following scripts:
 1. Distribution
 
@@ -6,7 +5,7 @@ Firmware 2.0 comes currently has the following scripts:
 
 3. PXI with FCPSON
 
-### Install
+## Install
 1. Plug in the Scanner Pro to a USB port on a computer.
 
 2. Run Scanner Pro Manager.
@@ -19,7 +18,7 @@ Firmware 2.0 comes currently has the following scripts:
 
 4. Click "Run".
 
-### Execute Command
+## Execute Command
 Interaction with the device is done through serial commands. This is only for the precompiled firmware from [releases.](https://github.com/oschwartz10612/Scanner-Pro-MK3/releases)
 
 1. Plug in the Scanner Pro to a USB port on a computer.
@@ -40,7 +39,7 @@ Ready to accept commands!
 
 7. Type the command in the input next to "Send" and click "Send"
 
-#### Available GET Commands
+### Available GET Commands
 ```
 GET school_code
 ```
@@ -54,7 +53,7 @@ GET installed_scripts
 ```
 Gets the current installed script codes.
 
-#### Available SET Commands
+### Available SET Commands
 ```
 SET school_code <code>
 ```
