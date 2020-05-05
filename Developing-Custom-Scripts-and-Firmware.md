@@ -8,7 +8,15 @@
 7. Hover over the entry and click install.
 
 ## Write your script
-It is recommended to start with the simple example.
+It is recommended to start with the simple example. You can find this under File > Examples > Examples From Custom Libraries > ScannerPro > Simple_Start
+
+This simple example sketch walks you through using basic functions of the board.
+
+## The Library
+The library is included with the board installation. It can be included in a new sketch with the following
+`#include <Scanner.h>`
+
+See the library documentation for more information.
 
 ## Export your firmware
 Sketch > Export compiled Binary
