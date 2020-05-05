@@ -30,7 +30,7 @@ Interaction with the device is done through serial commands. This is only for th
 4. Click "Connect" and ensure that the device connects.
 
 5. Plug a scanner into the Scanner Pro and scan the following barcode to change the device into program mode.
-![program](https://raw.githubusercontent.com/oschwartz10612/Scanner-Pro-MK3/master/assets/program.png)
+![program](https://raw.githubusercontent.com/oschwartz10612/Scanner-Pro-MK3/master/docs/program.png)
 
 6. Wait for the following output
 ```
