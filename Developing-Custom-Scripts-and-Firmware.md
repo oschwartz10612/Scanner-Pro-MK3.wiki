@@ -16,7 +16,7 @@ This simple example sketch walks you through using basic functions of the board.
 The library is included with the board installation. It can be included in a new sketch with the following
 `#include <Scanner.h>`
 
-See the library documentation for more information.
+See the [library documentation](https://github.com/oschwartz10612/Scanner-Pro-MK3/wiki/Scanner-Library) for more information.
 
 ## Export your firmware
 Sketch > Export compiled Binary
