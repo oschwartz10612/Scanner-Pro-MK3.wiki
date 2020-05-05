@@ -8,7 +8,7 @@ Firmware 2.0 comes currently has the following scripts:
 ## Install
 1. Plug in the Scanner Pro to a USB port on a computer.
 
-2. Run Scanner Pro Manager.
+2. [Download](https://github.com/oschwartz10612/Scanner-Pro-MK3/releases) and run Scanner Pro Manager.
 
 3. Ensure that the port is correctly selected.
 
