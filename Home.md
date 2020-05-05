@@ -5,7 +5,7 @@ A simple Arduino based USB device that interfaces with common USB barcode scanne
 ## Scanner Pro Manager
 A desktop application to install precompiled firmware for Scanner Pro boards as well as interacting over UART. Download from [releases](https://github.com/oschwartz10612/Scanner-Pro-MK3/releases). 
 
-Firmware files are distributed in .hex precompiled binaries. See [the wiki](https://github.com/oschwartz10612/Scanner-Pro-MK3/wiki/FCPS-Precompiled-Firmware-2.0) to browse and install precompiled firmware. Current precompiled firmware includes:
+Firmware files are distributed in .hex precompiled binaries. See [the wiki](https://github.com/oschwartz10612/Scanner-Pro-MK3/wiki/Scanner-Pro-Manager) to browse and install precompiled firmware. Current precompiled firmware includes:
  1. [FCPS Firmware 2.0](https://github.com/oschwartz10612/Scanner-Pro-MK3/wiki/FCPS-Precompiled-Firmware-2.0)
 
 If you have written firmware and would like to share. Open a pull request and include your source code and compiled hex in the firmwares directory.
