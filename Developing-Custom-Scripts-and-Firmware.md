@@ -47,7 +47,8 @@ See the [library documentation](https://github.com/oschwartz10612/Scanner-Pro-MK
 
 ## Export your firmware
 Sketch > Export compiled Binary
+
 The binary hex file will be placed into your sketch folder.
 
 ## Make a pull request!
-Once you have written and your firmware, open a pull request. 
+Once you have written your firmware, open a pull request to add it to the repository in the firmware directory so others can use your script.
