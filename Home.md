@@ -11,7 +11,7 @@ Firmware files are distributed in .hex precompiled binaries. See [the wiki](http
 If you have written firmware and would like to share. Open a pull request and include your source code and compiled hex in the firmwares directory.
 
 ## Developing Firmware
-Custom sketches can be written for the board in using the Arduino Board framework. Reference [the wiki](https://github.com/oschwartz10612/Scanner-Pro-MK3/wiki/Developing-Custom-Scripts-and-Firmware) for more information.
+Custom sketches can be written for the board in using the Arduino framework. Reference [the wiki](https://github.com/oschwartz10612/Scanner-Pro-MK3/wiki/Developing-Custom-Scripts-and-Firmware) for more information.
 
 ## PCB and Parts
 PCB files and a BOM are included in the repo. If you would like one you can reach out.
