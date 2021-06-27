@@ -20,7 +20,6 @@ void loop() {
     
     key = (char)Serial1.read(); //Read the keyboard data into a char.
 
-    Serial.println(key);
     //Example munipulation
     Keyboard.press(ctrlKey); //Hold down ctrl key 
     delay(10); //Wait 10 milliseconds to give everything a breather
