@@ -2,7 +2,6 @@ Useful to modify default keyboard behavior.
 
 ## Example Script
 ```c++
-  
 #include <Keyboard.h>
 
 char key;
@@ -10,6 +9,8 @@ char ctrlKey = KEY_LEFT_CTRL;
 
 void setup() {
   //Put your code here to run once
+    Serial1.begin(9600); //Start listening for keyboard commands
+    Keyboard.begin(); //Start the keyboard slave device
 }
 
 void loop() {
@@ -19,6 +20,7 @@ void loop() {
     
     key = (char)Serial1.read(); //Read the keyboard data into a char.
 
+    Serial.println(key);
     //Example munipulation
     Keyboard.press(ctrlKey); //Hold down ctrl key 
     delay(10); //Wait 10 milliseconds to give everything a breather
