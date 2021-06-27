@@ -1,4 +1,3 @@
-# Keyboard Pass through
 Useful to modify default keyboard behavior.
 
 ## Example Script
